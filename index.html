@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll-Driven Video</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.body.innerHTML =
+          '<main style="font-family:Segoe UI,Arial,sans-serif;padding:24px;line-height:1.5;color:#111">' +
+          "<h1>Run this project with a local server</h1>" +
+          "<p>You opened the source file directly via <code>file://</code>, so Vite modules cannot load.</p>" +
+          "<p>Use <code>npm install</code> then <code>npm run dev</code>, and open <code>http://localhost:5173</code>.</p>" +
+          "<p>For a build output, run <code>npm run build</code> and open <code>dist/index.html</code>.</p>" +
+          "</main>";
+      }
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
